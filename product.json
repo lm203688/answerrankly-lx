@@ -1,0 +1,53 @@
+{
+  "name": "AnswerRankly",
+  "shortName": "AnswerRankly",
+  "tagline": "Local-first AEO visibility tracker for AI search answers",
+  "description": "Track whether your brand is mentioned in AI search answers - ChatGPT, Perplexity, Gemini, Claude and others - by pasting the answer you got. Record the engine, your question, whether your brand was cited, and any snippet, then see your mention rate and breakdowns locally. All data stays on your device. No servers, no accounts, no telemetry.",
+  "theme": "#2563eb",
+  "category": "Productivity",
+  "price": 12.99,
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "card",
+  "free": { "text": "Track 1 brand and up to 30 checks, with mention-rate statistics" },
+  "pro": { "text": "Unlimited brand tracking, unlimited checks, CSV export and multi-engine breakdowns", "price": "$12.99 once" },
+  "features": [
+    "Log a check: engine (ChatGPT, Perplexity, Gemini, Claude, other), question and whether your brand was cited",
+    "Optional snippet and link from the answer you saw",
+    "Mention rate and total checks across all engines and brands",
+    "Breakdown by engine, brand and month (SVG trend)",
+    "Multi-brand tracking (Pro)",
+    "CSV export of your whole log (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB); nothing is uploaded" },
+    { "label": "Tracking", "value": "Manual - you paste the AI answer you saw; no crawler" },
+    { "label": "Export", "value": "CSV export of the whole check log (Pro)" },
+    { "label": "Price", "value": "$12.99 one-time (Pro); Free tier with 1 brand and 30 checks" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "AnswerRankly vs enterprise AEO suites",
+    "headers": ["AnswerRankly", "Enterprise AEO suites"],
+    "rows": [
+      ["$12.99 once", "$49-199/month"],
+      ["You paste the answer; 100% local", "Automated crawler + cloud"],
+      ["No account, no data leaves your device", "Brand and query data on their servers"]
+    ]
+  },
+  "faq": [
+    { "q": "Where is my tracking data stored?", "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline." },
+    { "q": "Does AnswerRankly crawl AI engines for me?", "a": "No. v1 is a manual tracker: you paste the AI answer you saw and record whether your brand was cited. It does not crawl, scrape or automate any AI engine, and it does not run a background service." },
+    { "q": "Is this a full AEO platform?", "a": "No. v1 is a local-first visibility workbook for your own checks. It gives you mention-rate statistics and breakdowns; it does not replace a B2B AEO platform with automated monitoring, which needs a backend." },
+    { "q": "Is there a free version?", "a": "Yes - 1 brand and up to 30 checks are free. Pro removes the limits and adds multi-brand tracking and CSV export." },
+    { "q": "How much is Pro?", "a": "$12.99 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + a fully on-device manual AEO visibility tracker with mention-rate statistics, no crawler and no account.",
+  "keywords": ["aeo", "answer engine optimization", "ai search visibility", "brand mention", "chatgpt mentions", "perplexity mentions", "ai visibility tracker", "local", "offline", "privacy"],
+  "jsonldType": "SoftwareApplication",
+  "social": "AnswerRankly: track whether your brand is cited in AI search answers - ChatGPT, Perplexity, Gemini, Claude - locally, $12.99 once.",
+  "ai": null,
+  "crossLinks": []
+}
