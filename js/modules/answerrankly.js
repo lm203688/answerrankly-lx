@@ -44,7 +44,7 @@ export function makeAnswerrankly(config, ctx) {
     if (!name) return { ok: false, error: 'Enter a brand name.' };
     const existing = await listBrands();
     if (!isPro() && existing.length >= FREE_BRANDS) {
-      return { ok: false, error: 'Brand limit reached (up to ' + FREE_BRANDS + ' in Free). Pro removes the limit \u2014 coming soon.' };
+      return { ok: false, error: 'Brand limit reached (up to ' + FREE_BRANDS + ' in Free). Pro removes the limit.' };
     }
     if (existing.length >= MAX_BRANDS) return { ok: false, error: 'Brand limit reached (' + MAX_BRANDS + ').' };
     const id = await ctx.db.add('brands', { name, createdAt: nowIso(), updatedAt: nowIso() });
@@ -71,7 +71,7 @@ export function makeAnswerrankly(config, ctx) {
     if (!brands.find((x) => x.id === brandId)) brandId = brands[0].id;
     const count = (await listChecks()).length;
     if (!isPro() && count >= FREE_CHECKS) {
-      return { ok: false, error: 'Check limit reached (up to ' + FREE_CHECKS + ' in Free). Pro removes the limit \u2014 coming soon.' };
+      return { ok: false, error: 'Check limit reached (up to ' + FREE_CHECKS + ' in Free). Pro removes the limit.' };
     }
     const id = await ctx.db.add('checks', {
       engine, brandId, question,
@@ -121,7 +121,7 @@ export function makeAnswerrankly(config, ctx) {
   /* ---------- CSV export (Pro) ---------- */
 
   async function csvExport() {
-    if (!isPro()) return { ok: false, error: 'CSV export is a Pro feature \u2014 coming soon.' };
+    if (!isPro()) return { ok: false, error: 'CSV export is a Pro feature.' };
     const rows = await listChecks();
     if (!rows.length) return { ok: false, error: 'No checks to export yet.' };
     const brandName = async (id) => { const b = await ctx.db.get('brands', id); return b ? b.name : ''; };
@@ -210,7 +210,7 @@ export function makeAnswerrankly(config, ctx) {
     const show = (t) => { q('status').textContent = t || ''; };
     const showB = (t) => { q('brandstatus').textContent = t || ''; };
     const showData = (t) => { q('dataStatus').textContent = t || ''; };
-    if (!pro) show('Free: up to ' + FREE_CHECKS + ' checks and ' + FREE_BRANDS + ' brand.' + (!cfg.buyoutLink ? ' Pro is coming soon.' : ' Upgrade to Pro for no limits.'));
+    if (!pro) show('Free: up to ' + FREE_CHECKS + ' checks and ' + FREE_BRANDS + ' brand.' + (!cfg.buyoutLink ? '' : ' Upgrade to Pro for no limits.'));
 
     async function renderOverview() {
       const r = await api.mentionRate();
